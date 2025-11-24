@@ -1,5 +1,5 @@
 def add(x, y):
-    return x + y
+    return float(x) + float(y)  # <--- Changed to float conversion
 
 def subtract(x, y):
     return x - y
